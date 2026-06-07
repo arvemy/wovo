@@ -2053,9 +2053,9 @@ dependencies = [
 
 [[package]]
 name = "icons"
-version = "0.18.2"
+version = "0.18.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "72b7b382b52bbad4f3d61b1f974a7a9b059fcf26e2885ece0c879db50fcd8861"
+checksum = "fcd64e905546df827abb60b227d2c147e16cd197586a26275e0c37d06743b9b5"
 dependencies = [
  "leptos",
  "strum",
